@@ -49,7 +49,7 @@ function App() {
         <Home />
       </section>
 
-      <section id="about" class="about-section">
+      <section id="about" className="about-section">
           <h2>About Me?</h2>
           <p>I'm a full-stack developer passionate about building practical, 
             user-focused web applications.</p>
